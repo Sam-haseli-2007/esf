@@ -3,7 +3,7 @@ workflows:
     name: Android Light
     max_build_duration: 30
     environment:
-      flutter: stable
+      flutter: stablepython3 -c 'import json, os; p = os.path.expanduser("~/.config/Code/User/settings.json"); d = json.load(open(p, encoding="utf-8")); d["terminal.integrated.fontFamily"] = "monospace, Vazirmatn"; json.dump(d, open(p, "w", encoding="utf-8"), indent=4, ensure_ascii=False); print("OK: VS Code terminal font updated")'
     scripts:
       - flutter pub get
       - flutter build apk --release --target-platform android-arm64
